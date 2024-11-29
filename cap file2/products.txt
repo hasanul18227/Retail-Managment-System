@@ -1,0 +1,12 @@
+1
+Name:bra
+Category:a
+Buy Price:200.00
+Sell prize:300.00
+Stock quantity:11
+2
+Name:cal
+Category:a
+Buy Price:100.00
+Sell prize:120.00
+Stock quantity:19
